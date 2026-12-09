@@ -24,6 +24,7 @@ import type { PageFolder, Translation, Redirect as RedirectType } from '@/types'
 // Static by default for performance, dynamic only when pagination is requested
 export const revalidate = false; // Cache indefinitely until publish invalidates
 export const dynamicParams = true;
+export const dynamic = 'force-dynamic';
 
 /**
  * Generate static params for known published pages
